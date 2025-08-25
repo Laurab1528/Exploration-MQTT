@@ -1,0 +1,11 @@
+services:
+  alloydb:
+    image: google/alloydbomni:15-bookworm
+    ports:
+      - "5433:5432"
+    environment:
+      POSTGRES_PASSWORD: password
+      POSTGRES_USER: user
+      POSTGRES_DB: db
+      
+
